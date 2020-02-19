@@ -1,0 +1,69 @@
+Welcome to the tatacara wiki!
+
+•> salin link dios lalu tempelkan di crom atau browser lainnya
+
+•> lalu tempel kan kode SQL nya di dios 
+
+•> lalu ada tulisan (Enter ortional delimiter sring) kita hapus dulu yang di kotak kecil
+
+•> lalu klik yang (CONVERT)
+
+•> lalu copy codenya semua, dan simpan dulu biar gak hilang
+
+•> dan jangan lupa di awal codenya tadi di tambahin (0x)
+
+•> lalu cari target nya
+
+•> ketik dork nya di crom
+
+•> cari satu website yang vuln
+
+•> dan untuk mengetahui web nya vuln atau enggak, kalian harus tambahin (') di akhir link website tadi 
+
+      #contohnya=
+(asli:  https://buenapetcilinic.com/staff.php?id=2 )
+
+{tambhan: https://buenapetcilinic.com/staff.php?id=2' }
+
+•> lalu kalau eror sperti misal awalnya webnya normal terus ada banyak tulisan" aneh berarti itu eror  dan web itu bisa di hack
+
+•> kembali ke target kita tadi, gak ada eror sama sekali 
+
+•> lalu seperti tadi tambahin (') cek dulu biar tau vuln / enggak nya 
+
+•> dan kalu vuln lansung aja
+
+        #contohnya=
+
+(asli: http://www.acrobat-tlt.ru/trainers.php?id=3 )
+
+{tambahan: http://www.acrobat-tlt.ru/trainers.php?id=3+order+by+1--+- }
+
+•> lalu kalo ngga eror kita tambahin lagi yag tadi angka 1 menjadi 99 
+
+•> dan kalo masih nggak eror kita tambahin (%27) contoh= 
+
+http://www.acrobat-tlt.ru/trainers.php?id=3%27+order+by+99--+-
+dan enter
+kalo di website munculnya cuma tulisan brati sudaah bisa di hack
+
+•> lalu kita cari lagi erornya di (5) yang (99) tadi di ganti 5 dan kalo website nya kembali semula kita tambahin jadi (6) karna bisanya 5 sampe 9 biasanya
+
+•> oke yang 5 tadi kita ganti 6 dan kalo eror berati kita hack nya di 5 contoh:
+
+http://www.acrobat-tlt.ru/trainers.php?id=-3%27+union+select+1,2,3,4,5--+-
+
+di tambahin (-) di depan angka 3 lalu order nya kita gantu union lalu by nya kita ganti select, nah kan tadi kita erornya di angka 6 ya brati kita hack nya di angka 1 sampe 5 dgn (,) juga nah gitu, intinya kalo kita erornya di (3) berati kita tulisnya 1,2--+- lalu enter
+
+•> dan website tadi akan muncul angka 4 doang 
+
+•> angka 4 di website tadi sbgai pemberitahu biat kita bisa depes websitenya
+
+•> lalu kita copy yang tadi kita convert
+yang awalnya di tambahin (0x) tadi,
+copy semua code nya lalu tempel kan di alamat nya
+
+•> posisi nya saat nempel nya itu di angka 4 tadi karna muncul nya di website nya gitu contoh 1,2,3,(di sini),5 dan angka 4 kita hps
+
+•> lalu tekan enter
+
